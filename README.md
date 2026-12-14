@@ -2,13 +2,13 @@
 
 Explore 112 pieces of Indian and Western clothing, compare fictional store prices and find similar garments from a photo. This portfolio reconstruction by **Anusha RD** uses Python, scikit-learn, Django, SQLite and browser JavaScript.
 
-**[Download the offline demo](https://raw.githubusercontent.com/Anusha548/Clothing-Recommender-System/main/docs/index.html)** · [Source and setup](TrendScout/) · [Catalogue](TrendScout/catalog.csv)
+**[Open live demo](https://anusha548.github.io/Clothing-Recommender-System/)** · [Download offline HTML](https://github.com/Anusha548/Clothing-Recommender-System/raw/refs/heads/main/docs/index.html) · [Source and setup](TrendScout/) · [Catalogue](TrendScout/catalog.csv)
 
 ![TrendScout collection with style quiz, photo search and clothing filters](docs/collection.png)
 
 ## Try it in a minute
 
-Save the linked HTML file as `TrendScout.html` and open it in Chrome or Edge. If you cloned the repository, open `docs/index.html` directly.
+Open the live demo above or save the linked HTML file as `TrendScout.html` and open it in Chrome or Edge. If you cloned the repository, open `docs/index.html` directly.
 
 1. Open **Field Jacket** to compare three prices. Save it, then select **For you** to see how it influences the recommendations.
 2. Take the style quiz to set a collection, occasion and preferred price. Use the price filter for a strict limit.
