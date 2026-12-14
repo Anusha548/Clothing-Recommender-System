@@ -1,0 +1,191 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TrendScout • Fashion discovery</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f6;color:#282321;font:15px Arial,sans-serif;--red:#98332e}main,header,footer{width:min(92%,1360px);margin:auto}header,nav,.flex,.filters{display:flex;align-items:center;gap:16px;flex-wrap:wrap}header{justify-content:space-between;padding:23px 0;border-bottom:1px solid #cec9c3}strong,h1,h2,h3{font-family:Georgia,serif;font-weight:400;margin:0}strong{font-size:36px;letter-spacing:-2px}i,em{color:var(--red)}small{font-size:11px;letter-spacing:1.9px;text-transform:uppercase;font-weight:bold;color:var(--red)}
+button,input,select{font:inherit;background:none;color:inherit;border:0;padding:9px;cursor:pointer}input,select{background:white;border:1px solid #d9d5cd;padding:12px;max-width:100%;border-radius:5px}input{cursor:text;width:250px}button:hover,button[aria-pressed=true]{color:var(--red);text-decoration:underline;text-underline-offset:6px}
+.hero{padding:45px 0 25px}h1{font-size:clamp(44px,5.6vw,86px);letter-spacing:-.05em;margin:10px 0}p{line-height:1.55;color:#645c55;margin:10px 0}.filters{gap:10px;padding-bottom:24px}#reset{color:var(--red)}.flex{justify-content:space-between}#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 20px;margin:17px 0 60px}article{position:relative;min-width:0}.photo{background-size:400% 400%;aspect-ratio:1;width:100%;display:block;border-radius:8px;background-color:#e2dcd6}.photo:hover{box-shadow:0 0 0 2px #ad9384}.heart,.close{background:#fffefb;border-radius:50%;width:38px;height:38px;padding:0;font-size:23px;position:absolute;top:10px;right:10px;z-index:1}.heart:hover,.heart[aria-pressed=true]{text-decoration:none}.name{display:block;font:23px Georgia;padding:14px 0 4px;text-align:left}.hint{font-size:13px;color:#665f5c;line-height:1.55}.cost{font-weight:600;margin:7px 0}.action{background:#292521;color:white;padding:13px 19px;border-radius:5px}.action:hover{background:var(--red);color:white;text-decoration:none}.more{font-size:14px;color:var(--red);padding:6px 0}dialog{border:none;width:min(92%,800px);padding:30px;border-radius:12px;color:inherit;background:#faf9f6}dialog::backdrop{background:#201c1988}.details{display:grid;grid-template-columns:1fr 1fr;gap:24px}h2{font-size:32px;margin:12px 0}.store{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #ddd}.pick{color:#176149;font-weight:bold}.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.mini button{padding:0;text-align:left}.mini b{display:block;margin:8px 0}footer{border-top:1px solid #ccc;padding:25px 0 48px;color:#665f5c;font-size:13px;line-height:1.65}
+@media(max-width:850px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.hero{padding-top:24px}nav{gap:8px}nav button{padding:6px 2px;font-size:14px}.filters>*{flex:1 1 42%;min-width:0}.filters input{flex-basis:100%}.name{font-size:19px}.details{display:block}dialog{padding:18px}.details .photo{width:60%;margin:0 auto 18px}.mini{font-size:13px}.heart{width:32px;height:32px}.flex{gap:6px}h2{font-size:25px}}
+
+.hero{background:#f0d0b8 url(/static/hero.jpg) right 16% / 73% auto no-repeat;position:relative;isolation:isolate;margin:20px 0;padding:40px 4%;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#f0d0b8 27%,transparent 65%)}
+.hero p{max-width:46%;color:#472e25;margin-bottom:22px}.hero h1{font-size:clamp(38px,5.2vw,80px)}
+#visual{background:#fffaf4;padding:13px 18px;border-radius:5px}#message:not(:empty){padding:15px 0}
+#questions{max-width:490px}#questions label{display:block;margin:17px 0}#questions select{display:block;width:100%;margin-top:5px}
+.filters input{flex:1;min-width:130px}.filters>*{font-size:14px}.buttons{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:900px){.hero{background-size:cover;background-position:60% top}.hero:before{background:linear-gradient(90deg,#f0d0b8 15%,transparent 80%)}}
+@media(max-width:600px){.hero{background-size:100% auto;background-position:top;padding:40% 15px 16px}.hero:before{background:linear-gradient(0deg,#f0d0b8 53%,transparent 76%)}.hero p{max-width:100%;font-size:14px;margin-bottom:10px}.buttons>*{font-size:13px;padding:12px!important}header small{display:none}header{justify-content:center;gap:8px;padding:12px 0}.hero h1{font-size:36px}.filters input{flex-basis:100%}.hero{margin-top:10px}}
+</style>
+<header><strong>Trend<i>Scout</i></strong><nav><button id="all">Explore</button><button id="you">For you</button><button id="saved">♡ Wishlist</button></nav><small>Fashion demo</small></header>
+<main><section class="hero"><small id="eyebrow">The collection</small><h1 id="headline"></h1><p id="lead"></p>
+<div class="buttons"><button id="quiz" class="action">Take style quiz</button> <button id="visual">Search by photo</button></div></section>
+<input type=file id=upload hidden accept="image/png,image/jpeg,image/webp">
+<div class="flex"><div id="message" role=status></div><div id="preview" hidden><img alt="Search reference" width=58 id=thumb><button id=discard>Clear photo ×</button></div></div>
+<dialog id=questions aria-label="Style preferences"><button class=close aria-label="Close quiz" onclick="this.parentNode.close()">×</button><small>Your style profile</small><h2>What do you like?</h2><p>Choose your preferences to influence the order of your picks. For a strict budget, use the price filter.</p>
+<label>Collection<select id=pdepartment><option value="">Anything</option><option>Women</option><option>Men</option></select></label>
+<label>Occasion<select id=pstyle><option value="">Any occasion</option><option>Everyday</option><option>Work</option><option>Festive</option><option>Evening</option></select></label>
+<label>Preferred price<select id=pmax><option value="">Flexible</option><option value=1500>Up to ₹1,500</option><option value=2500>Up to ₹2,500</option><option value=4000>Up to ₹4,000</option></select></label>
+<button id=apply class=action>See my picks</button> <button id=forget>Clear preferences</button></dialog>
+<div class="filters"><input type="search" id="search" placeholder="Search denim, linen, olive…" aria-label="Search collection"><select id="department" aria-label="Collection"><option value="">All collections</option></select><select id="wear" aria-label="Wear"><option value="">All styles</option></select><select id="category" aria-label="Category"><option value="">All categories</option></select><select id="color" aria-label="Colour"><option value="">All colours</option></select><select id="budget" aria-label="Maximum price"><option value="">Any price</option><option value="1500">Up to ₹1,500</option><option value="2000">Up to ₹2,000</option><option value="2500">Up to ₹2,500</option></select><select id="sort" aria-label="Sort"><option value="">Recommended</option><option value="1">Price low to high</option><option value="-1">Price high to low</option></select><button id="reset">Reset filters</button></div>
+<div class="flex"><b id="count" role="status">Loading collection…</b><span class="hint">Illustrative prices in INR</span></div><div id="grid"></div><p id="empty"></p></main>
+<footer>TrendScout by Anusha RD · Portfolio reconstruction<br>AI-generated product images and fictional store prices. No purchases or live deals. Style picks use preferences and saved pieces. Photo search compares colours and outlines locally. Your wishlist stays in this browser.</footer>
+<dialog aria-labelledby="item"><button class="close" aria-label="Close" onclick="this.parentNode.close()">×</button><section id="inside"></section></dialog>
+<img hidden id=sheet0 src="/static/0.jpg"><img hidden id=sheet1 src="/static/1.jpg"><img hidden id=sheet2 src="/static/2.jpg"><img hidden id=sheet3 src="/static/3.jpg"><img hidden id=sheet4 src="/static/4.jpg"><img hidden id=sheet5 src="/static/5.jpg"><img hidden id=sheet6 src="/static/6.jpg"><script>
+const el=id=>document.getElementById(id), dialog=document.querySelector('dialog[aria-labelledby]')
+const money=n=>'₹'+n.toLocaleString('en-IN'), price=r=>Math.min(...r.prices)
+let data=[],saved=[],mode='all',current=0
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const pic=r=>'background-image:var(--s'+Math.floor(r.id/16)+');background-position:'+((r.id%4)*100/3)+'% '+(Math.floor(r.id%16/4)*100/3)+'%'
+function shared(a,b){
+ const words=r=>[r.category,r.color,...r.tags.split(" "),r.style,r.department,r.wear]
+ return words(a).filter(w=>words(b).includes(w)).slice(0,3).join(' · ')
+}
+function score(r){return .6*affinity(r)+.4*saved.reduce((s,id)=>s+data[id].scores[r.id],0)/(saved.length||1)}
+function render(){
+ const photo=mode==='photo'
+ el('preview').hidden=!photo
+ el('eyebrow').textContent=photo?'Visual search':mode==='all'?'The collection':'Personal collection'
+ const personal=mode==='you',list=mode==='saved'
+ el('headline').innerHTML=photo?'Visual <em>matches.</em>':personal?'Picked for <em>you.</em>':list?'Your <em>wishlist.</em>':'Find your <em>style.</em>'
+ el('lead').textContent=photo?'Compare colour and silhouette. Your photo stays in this tab.':personal?'Recommendations based on your preferences and saved pieces.':list?'Open a piece for price comparisons and similar styles.':'Explore Indian and western wear. Find pieces that fit your style and budget.'
+ for(const k of ['all','you','saved'])el(k).setAttribute('aria-pressed',mode===k)
+ el('saved').textContent='♡ Wishlist ('+saved.length+')'
+ const q=el('search').value.toLowerCase().trim().split(/\s+/)
+ let rows=data.filter(r=>q.every(w=>[r.name,r.color,r.category,r.tags,r.style,r.wear,r.department].join(' ').toLowerCase().includes(w))&&['department','wear','category','color'].every(k=>!el(k).value||r[k]===el(k).value)&&(!el('budget').value||price(r)<=+el('budget').value)&&(list?saved.includes(r.id):personal?!saved.includes(r.id)&&score(r)>0:true))
+ const order=+el('sort').value
+ rows.sort((a,b)=>order?order*(price(a)-price(b)):photo?visual[a.id]-visual[b.id]:personal?score(b)-score(a):a.order-b.order)
+ el('count').textContent=rows.length+' piece'+(rows.length===1?'':'s')
+ el('empty').textContent=rows.length?'':!saved.length&&!preference()&&mode!=='all'?'Select Explore and tap a heart to save your first piece.':'No matches. Reset filters or try another style.'
+ el('grid').innerHTML=rows.map(r=>{
+ const liked=saved.includes(r.id)
+ const best=personal?data[[...saved].sort((a,b)=>r.scores[b]-r.scores[a])[0]]:null
+ return `<article><button class="photo" style="${pic(r)}" data-open="${r.id}" aria-label="View ${esc(r.name)}"></button><button class="heart" data-save="${r.id}" aria-pressed="${liked}" aria-label="Save ${esc(r.name)}">${liked?'♥':'♡'}</button><button class="name" data-open="${r.id}">${esc(r.name)}</button><div class="hint">${esc(r.color)} · ${esc(r.category)}</div><div class="cost">From ${money(price(r))}</div>${personal?'<div class="hint">'+esc(why(r,best))+'</div>':''}<button class="more" data-open="${r.id}">Compare 3 prices</button></article>`
+ }).join('')
+}
+function show(id){
+ current=id
+ const r=data[id], related=data.filter(v=>v.id!==id&&r.scores[v.id]>0).sort((a,b)=>r.scores[b.id]-r.scores[a.id]).slice(0,3)
+ el('inside').innerHTML=`<div class="details"><div><div class="photo" style="${pic(r)}"></div></div><div><small>${esc(r.color)} / ${esc(r.category)}</small><h2 id="item">${esc(r.name)}</h2><div class="hint">${esc(r.department)} · ${esc(r.wear)} · ${esc(r.style)}</div>${r.tags.includes('tee')?'<p><a target="_blank" rel="noopener noreferrer" href="https://www.uniqlo.com/in/en/products/E422992-000?colorCode=COL08">Similar crew tee at UNIQLO India ↗</a></p>':''}<p>Fictional store prices</p>${r.prices.map((n,i)=>`<div class="store ${n===price(r)?'pick':''}"><span>${['Studio','Market','Outlet'][i]}</span><span>${n===price(r)?'Lowest · ':''}${money(n)}</span></div>`).join('')}<p>Price difference: ${money(Math.max(...r.prices)-price(r))}</p><button class="action" data-save="${id}">${saved.includes(id)?'Remove from wishlist':'Save to wishlist'}</button></div></div><h2>Similar pieces</h2><div class="mini">${related.map(v=>`<button data-open="${v.id}"><span class="photo" style="${pic(v)}"></span><b>${esc(v.name)}</b><span class="hint">${esc(shared(r,v))}</span></button>`).join('')}</div>`
+ if(!dialog.open)dialog.showModal()
+ dialog.scrollTop=0
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button')
+ if(!b)return
+ if(b.hasAttribute('data-open'))show(+b.dataset.open)
+ if(b.hasAttribute('data-save')){
+ const i=+b.dataset.save
+ saved=saved.includes(i)?saved.filter(x=>x!==i):[...saved,i]
+ try{localStorage.setItem('trend-demo',JSON.stringify(saved))}catch{}
+ render()
+ if(dialog.open)show(current)
+ }
+})
+function reset(){for(const k of ['search','department','wear','category','color','budget','sort'])el(k).value='';render()}
+let pref={},visual=null,cache,uploadToken=0
+try{pref=JSON.parse(localStorage.getItem('ts-style')||'{}')||{}}catch{}
+function affinity(r){
+ const votes=[]
+ if(pref.department)votes.push(+(pref.department===r.department))
+ if(pref.style)votes.push(+(pref.style===r.style))
+ if(pref.max)votes.push(+(price(r)<=+pref.max))
+ return votes.length?votes.reduce((a,b)=>a+b,0)/votes.length:0
+}
+function preference(){return !!(pref.department||pref.style||pref.max)}
+function why(r,best){
+ const a=[]
+ if(pref.department===r.department)a.push(r.department)
+ if(pref.style===r.style)a.push(r.style)
+ if(pref.max&&price(r)<=+pref.max)a.push('Within budget')
+ if(best&&best.scores[r.id]>0)a.push('Like '+best.name+' ('+shared(best,r)+')')
+ return a.join(' · ')
+}
+el('quiz').onclick=()=>{
+ for(const k of ['department','style','max'])el('p'+k).value=pref[k]||''
+ el('questions').showModal()
+}
+el('apply').onclick=()=>{
+ pref={}
+ for(const k of ['department','style','max'])pref[k]=el('p'+k).value
+ try{localStorage.setItem('ts-style',JSON.stringify(pref))}catch{}
+ el('questions').close()
+ el(preference()||saved.length?'you':'all').click()
+}
+el('forget').onclick=()=>{
+ for(const k of ['department','style','max'])el('p'+k).value=''
+ el('apply').click()
+}
+// Compare a centred subject with the surrounding background in a 32 x 32 sample.
+function descriptor(image,cell){
+ const c=document.createElement('canvas'); c.width=c.height=32
+ const ctx=c.getContext('2d')
+ ctx.fillStyle='white';ctx.fillRect(0,0,32,32)
+ let w=image.width,h=image.height
+ if(cell===undefined){
+ const ratio=32/Math.max(w,h)
+ ctx.drawImage(image,(32-w*ratio)/2,(32-h*ratio)/2,w*ratio,h*ratio)
+ }else ctx.drawImage(image,cell%4*w/4,Math.floor(cell/4)*h/4,w/4,h/4,0,0,32,32)
+ const p=ctx.getImageData(0,0,32,32).data
+ const bg=[0,1,2].map(j=>[0,31,992,1023].reduce((s,i)=>s+p[4*i+j],0)/4)
+ const rgb=[0,0,0],shape=Array(64).fill(0)
+ let sum=0
+ for(let i=0;i<1024;i++){
+ let weight=Math.min(1,Math.max(0,(Math.hypot(...bg.map((v,j)=>v-p[4*i+j]))-10)/34))
+ shape[Math.floor(i/128)*8+Math.floor(i%32/4)]+=weight/16
+ sum+=weight
+ rgb.forEach((_,j)=>rgb[j]+=p[4*i+j]*weight)
+ }
+ if(sum<6)return null
+ return {rgb:rgb.map(x=>x/sum),shape}
+}
+function distance(a,b){
+ if(!a||!b)return 2
+ return .65*Math.hypot(...a.rgb.map((x,i)=>x-b.rgb[i]))/441.67+.35*Math.hypot(...a.shape.map((x,i)=>x-b.shape[i]))/8
+}
+async function catalogueImages(){
+ if(cache)return cache
+ const images=await Promise.all(Array.from({length:7},async (_,i)=>{
+ let image=new Image()
+ image.src=el('sheet'+i).src;await image.decode();return image
+ }))
+ cache=data.map(r=>descriptor(images[Math.floor(r.id/16)],r.id%16))
+ return cache
+}
+el('visual').onclick=()=>el('upload').click()
+el('upload').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return
+ const token=++uploadToken
+ e.target.value=''
+ el('message').textContent='Looking for similar colours and shapes…'
+ let image
+ try{
+ if(!['image/png','image/jpeg','image/webp'].includes(f.type)||f.size>8000000)throw Error()
+ image=await createImageBitmap(f)
+ const d=descriptor(image)
+ if(!d)throw Error()
+ const items=await catalogueImages()
+ if(token!==uploadToken)return
+ if(visual)URL.revokeObjectURL(el('thumb').src);visual=items.map(x=>distance(x,d))
+ el('thumb').src=URL.createObjectURL(f)
+ mode='photo';reset()
+ el('message').textContent='Photo search active. Use a plain background for best results.'
+ }catch{if(token===uploadToken)el('message').textContent='Try a clear garment photo in JPG, PNG or WebP format under 8 MB.'}
+ finally{if(image)image.close()}
+}
+function clearPhoto(){
+ uploadToken++
+ if(visual)URL.revokeObjectURL(el('thumb').src)
+ visual=null;el('thumb').removeAttribute('src');el('message').textContent=''
+}
+el('discard').onclick=()=>el('all').click()
+
+async function start(){
+ for(let i=0;i<7;i++)document.documentElement.style.setProperty('--s'+i,'url("'+el('sheet'+i).src+'")')
+ data=await (await fetch('/api/catalog/')).json()
+ try{saved=[...new Set(JSON.parse(localStorage.getItem('trend-demo')||'[]'))].filter(i=>Number.isInteger(i)&&data[i])}catch{}
+ for(const k of ['department','wear','category','color'])for(const v of [...new Set(data.map(r=>r[k]))].sort())el(k).add(new Option(v,v))
+ for(const k of ['all','you','saved'])el(k).onclick=()=>{clearPhoto();mode=k;reset()}
+ for(const k of ['search','department','wear','category','color','budget','sort'])el(k).oninput=render
+ el('reset').onclick=reset
+ render()
+}
+start().catch(()=>el('count').textContent='Catalogue unavailable. Run python build.py before starting Django.')
+</script></html>

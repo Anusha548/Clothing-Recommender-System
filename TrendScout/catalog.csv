@@ -1,0 +1,113 @@
+name,category,color,tags,studio,market,outlet,department,wear,style,order
+Field Jacket,Outerwear,Olive,utility casual cotton cropped jacket,2290,2490,2390,Women,Western,Everyday,0
+Cable Knit,Tops,Ivory,sweater knit winter casual,1790,1590,1890,Women,Western,Everyday,12
+Poppy Sundress,Dresses,Red,floral midi summer day dress,2190,2390,1990,Women,Western,Everyday,5
+Indigo Denim,Bottoms,Indigo,straight denim jeans casual,2190,2090,2290,Women,Western,Everyday,13
+City Trench,Outerwear,Camel,tailored work coat classic,3990,3790,3890,Women,Western,Work,14
+Oxford Stripe,Tops,Blue,striped cotton shirt work classic,1390,1590,1490,Women,Western,Work,8
+Pleated Midi,Bottoms,Ivory,pleated skirt work midi classic,1690,1490,1590,Women,Western,Work,15
+Wide Leg Trousers,Bottoms,Black,tailored work classic trousers,1990,2090,1890,Women,Western,Work,16
+Denim Jacket,Outerwear,Blue,denim casual cotton cropped jacket,2490,2190,2390,Women,Western,Everyday,17
+Merlot Knit,Tops,Burgundy,sweater knit winter casual,1790,1890,1690,Women,Western,Everyday,18
+Noir Dress,Dresses,Black,evening midi dress classic,2590,2790,2690,Women,Western,Evening,19
+Cargo Trousers,Bottoms,Olive,utility casual cotton trousers,1890,1790,1990,Women,Western,Everyday,20
+Suede Bomber,Outerwear,Brown,suede winter casual cropped jacket,3490,3690,3290,Women,Western,Everyday,21
+Linen Shirt,Tops,White,linen shirt work summer classic,1490,1690,1590,Women,Western,Work,22
+Sage Wrap,Dresses,Sage,wrap midi summer day dress,2390,2190,2490,Women,Western,Everyday,23
+Sunday Denim,Bottoms,Blue,straight denim jeans casual,2090,2190,1890,Women,Western,Everyday,24
+Indigo Block-print Kurta,Indian wear,Indigo,block-print kurta,1590,1840,1690,Women,Indian,Everyday,25
+Pink Anarkali,Indian wear,Pink,anarkali,2840,2690,2590,Women,Indian,Festive,26
+Yellow Silk Saree,Indian wear,Yellow,silk saree,3740,3490,3590,Women,Indian,Festive,1
+White Cotton Kurti,Indian wear,White,cotton kurti,1040,890,790,Women,Indian,Everyday,27
+Emerald Saree,Indian wear,Emerald,saree,3090,3190,3340,Women,Indian,Festive,9
+Red Lehenga,Indian wear,Red,lehenga,2590,2490,2740,Women,Indian,Festive,28
+Teal Embroidered Kurta,Indian wear,Teal,embroidered kurta,2140,1990,1890,Women,Indian,Everyday,29
+Cream Anarkali,Indian wear,Cream,anarkali,2690,2790,2940,Women,Indian,Festive,30
+Lilac Saree,Indian wear,Lilac,saree,2640,2490,2390,Women,Indian,Festive,31
+Black Kurta,Indian wear,Black,kurta,1990,2140,1890,Women,Indian,Everyday,32
+Orange Kurti,Indian wear,Orange,kurti,2140,1890,1990,Women,Indian,Everyday,33
+Green Floral Lehenga,Indian wear,Green,floral lehenga,2890,2990,3140,Women,Indian,Festive,34
+Burgundy Kurta,Indian wear,Burgundy,kurta,2090,2340,2190,Women,Indian,Everyday,35
+Peach Saree,Indian wear,Peach,saree,3240,2990,3090,Women,Indian,Festive,36
+Navy Anarkali,Indian wear,Navy,anarkali,3090,3340,3190,Women,Indian,Festive,37
+Yellow Kurti,Indian wear,Yellow,kurti,2090,2190,2340,Women,Indian,Everyday,38
+Ivory Kurta,Indian wear,Ivory,kurta,1740,1490,1590,Men,Indian,Everyday,39
+Navy Nehru Vest,Indian wear,Navy,nehru vest,3340,3090,3190,Men,Indian,Festive,40
+Rust Kurta,Indian wear,Rust,kurta,1440,1290,1190,Men,Indian,Everyday,4
+Sage Sherwani,Indian wear,Sage,sherwani,2590,2690,2840,Men,Indian,Festive,41
+Red Sherwani,Indian wear,Red,sherwani,2290,2540,2390,Men,Indian,Festive,42
+Blue Cotton Kurta,Indian wear,Blue,cotton kurta,1240,990,1090,Men,Indian,Everyday,43
+Yellow Kurta,Indian wear,Yellow,kurta,2090,2340,2190,Men,Indian,Everyday,44
+Charcoal Nehru Vest,Indian wear,Charcoal,nehru vest,3240,2990,3090,Men,Indian,Festive,45
+Beige Nehru Vest,Indian wear,Beige,nehru vest,2890,2990,3140,Men,Indian,Festive,46
+Pink Kurta,Indian wear,Pink,kurta,790,890,1040,Men,Indian,Everyday,47
+Black Sherwani,Indian wear,Black,sherwani,3290,3190,3440,Men,Indian,Festive,48
+Green Kurta,Indian wear,Green,kurta,1690,1790,1940,Men,Indian,Everyday,49
+Lavender Kurta,Indian wear,Lavender,kurta,1990,1890,2140,Men,Indian,Everyday,50
+Navy Sherwani,Indian wear,Navy,sherwani,3090,3240,2990,Men,Indian,Festive,51
+Burgundy Nehru Vest,Indian wear,Burgundy,nehru vest,3490,3740,3590,Men,Indian,Festive,52
+White Chikankari Kurta,Indian wear,White,chikankari kurta,990,1090,1240,Men,Indian,Everyday,53
+Black Polo,Tops,Black,polo,990,1240,1090,Men,Western,Everyday,54
+White Crew Tee,Tops,White,crew tee,890,790,1040,Men,Western,Everyday,2
+Green Hoodie,Tops,Green,hoodie,2240,1990,2090,Men,Western,Everyday,55
+Blue Checked Shirt,Tops,Blue,checked shirt,1790,2040,1890,Men,Western,Everyday,56
+Red Overshirt,Tops,Red,overshirt,1340,1190,1090,Men,Western,Everyday,57
+Grey Hoodie,Tops,Grey,hoodie,1890,1790,2040,Men,Western,Everyday,58
+Mustard Tee,Tops,Mustard,tee,1590,1690,1840,Men,Western,Everyday,7
+Navy Polo,Tops,Navy,polo,2040,1790,1890,Men,Western,Everyday,59
+Blue Tee,Tops,Blue,tee,1690,1590,1840,Men,Western,Everyday,60
+Brown Polo,Tops,Brown,polo,1690,1790,1940,Men,Western,Everyday,61
+Ivory Sweatshirt,Tops,Ivory,sweatshirt,1590,1740,1490,Men,Western,Everyday,62
+Green Linen Shirt,Tops,Green,linen shirt,1990,2140,1890,Men,Western,Everyday,63
+Pink Oxford Shirt,Tops,Pink,oxford shirt,1540,1290,1390,Men,Western,Work,64
+Burgundy Sweatshirt,Tops,Burgundy,sweatshirt,1940,1790,1690,Men,Western,Everyday,65
+Navy Striped Tee,Tops,Navy,striped tee,1390,1640,1490,Men,Western,Everyday,66
+Grey Polo,Tops,Grey,polo,1690,1940,1790,Men,Western,Everyday,67
+Lilac Mini Dress,Dresses,Lilac,mini dress,1390,1290,1540,Women,Western,Everyday,68
+Black Floral Maxi,Dresses,Black,floral maxi,1890,2140,1990,Women,Western,Evening,69
+Ivory Slip Dress,Dresses,Ivory,slip dress,2190,2090,2340,Women,Western,Evening,10
+Green Sundress,Dresses,Green,sundress,1890,2040,1790,Women,Western,Everyday,70
+Red Midi Dress,Dresses,Red,midi dress,1740,1590,1490,Women,Western,Evening,71
+Yellow Floral Dress,Dresses,Yellow,floral dress,2340,2190,2090,Women,Western,Everyday,72
+Blue Denim Dress,Dresses,Blue,denim dress,990,1140,890,Women,Western,Everyday,73
+Navy Wrap Dress,Dresses,Navy,wrap dress,1540,1390,1290,Women,Western,Everyday,74
+White Lace Dress,Dresses,White,lace dress,2090,2340,2190,Women,Western,Evening,75
+Pink Cocktail Dress,Dresses,Pink,cocktail dress,2690,2840,2590,Women,Western,Evening,3
+Orange Maxi Dress,Dresses,Orange,maxi dress,1090,990,1240,Women,Western,Everyday,76
+Black Shirt Dress,Dresses,Black,shirt dress,1640,1490,1390,Women,Western,Everyday,77
+Blue Floral Dress,Dresses,Blue,floral dress,1290,1190,1440,Women,Western,Everyday,78
+Green Satin Slip,Dresses,Green,satin slip,1790,2040,1890,Women,Western,Evening,79
+Brown Shirt Dress,Dresses,Brown,shirt dress,1190,1090,1340,Women,Western,Everyday,80
+Purple Evening Gown,Dresses,Purple,evening gown,2890,3040,2790,Women,Western,Evening,81
+Khaki Chinos,Bottoms,Khaki,chinos,1890,2140,1990,Men,Western,Work,82
+Black Jeans,Bottoms,Black,jeans,2240,2090,1990,Men,Western,Everyday,83
+Blue Shorts,Bottoms,Blue,shorts,890,1040,790,Men,Western,Everyday,11
+Grey Joggers,Bottoms,Grey,joggers,1590,1840,1690,Men,Western,Everyday,84
+Indigo Jeans,Bottoms,Indigo,jeans,1790,1890,2040,Men,Western,Everyday,85
+White Shorts,Bottoms,White,shorts,1740,1490,1590,Men,Western,Everyday,86
+Green Cargos,Bottoms,Green,cargos,2240,2090,1990,Men,Western,Everyday,87
+Navy Chinos,Bottoms,Navy,chinos,1690,1790,1940,Men,Western,Work,88
+Brown Cargos,Bottoms,Brown,cargos,1290,1540,1390,Men,Western,Everyday,89
+Grey Tailored Trousers,Bottoms,Grey,tailored trousers,1940,1690,1790,Men,Western,Work,90
+Blue Jeans,Bottoms,Blue,jeans,1190,1290,1440,Men,Western,Everyday,91
+Black Shorts,Bottoms,Black,shorts,1590,1840,1690,Men,Western,Everyday,92
+Cream Tailored Trousers,Bottoms,Cream,tailored trousers,1240,990,1090,Men,Western,Work,93
+Tan Shorts,Bottoms,Tan,shorts,1440,1290,1190,Men,Western,Everyday,94
+Black Joggers,Bottoms,Black,joggers,1690,1940,1790,Men,Western,Everyday,95
+Blue Straight Jeans,Bottoms,Blue,straight jeans,1390,1290,1540,Men,Western,Everyday,96
+Blush Blazer,Outerwear,Blush,blazer,790,890,1040,Women,Western,Work,6
+White Tee,Tops,White,tee,1590,1840,1690,Women,Western,Everyday,97
+Blue Cropped Sweater,Tops,Blue,cropped sweater,1590,1740,1490,Women,Western,Everyday,98
+Black Biker Jacket,Outerwear,Black,biker jacket,1990,2140,1890,Women,Western,Everyday,99
+Green Satin Blouse,Tops,Green,satin blouse,990,890,1140,Women,Western,Work,100
+Beige Cardigan,Tops,Beige,cardigan,1590,1740,1490,Women,Western,Everyday,101
+Red Blazer,Outerwear,Red,blazer,1090,1190,1340,Women,Western,Work,102
+Navy Striped Tee,Tops,Navy,striped tee,2190,2090,2340,Women,Western,Everyday,103
+Navy Pencil Skirt,Bottoms,Navy,pencil skirt,1340,1190,1090,Women,Western,Work,104
+Pink Pleated Skirt,Bottoms,Pink,pleated skirt,1790,1890,2040,Women,Western,Everyday,105
+Olive Linen Trousers,Bottoms,Olive,linen trousers,2140,1990,1890,Women,Western,Everyday,106
+White Jeans,Bottoms,White,jeans,2340,2190,2090,Women,Western,Everyday,107
+Brown Cardigan,Tops,Brown,cardigan,990,1140,890,Women,Western,Everyday,108
+Lilac Blouse,Tops,Lilac,blouse,2190,2090,2340,Women,Western,Work,109
+Grey Blazer,Outerwear,Grey,blazer,1840,1590,1690,Women,Western,Work,110
+Yellow Tee,Tops,Yellow,tee,1890,2140,1990,Women,Western,Everyday,111
